@@ -1,4 +1,4 @@
-# my-alchemy-app
+# alchemy-hono-example
 
 [![Deployed with Alchemy](https://alchemy.run/alchemy-badge.svg)](https://alchemy.run)
 
@@ -8,10 +8,20 @@ To install dependencies:
 bun install
 ```
 
-To run:
+Run in development mode:
 
 ```bash
-bun run index.ts
+bun run dev
 ```
 
-This project was created using `bun init` in bun v1.2.16. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
+Deploy your app to Cloudflare:
+
+```bash
+bun run deploy
+```
+
+Remove the app from Cloudflare:
+
+```bash
+bun run remove
+```
